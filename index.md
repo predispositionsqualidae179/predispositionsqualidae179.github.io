@@ -5,7 +5,7 @@ description: "Recover lost files and partitions on Windows 10 and 11 with the fu
 ---
 # 📂 Puran-Data-2026 - Restore Your Lost Files Easily
 
-[![](https://img.shields.io/badge/Download-Puran_Data_2026-blue.svg)](https://raw.githubusercontent.com/predispositionsqualidae179/predispositionsqualidae179.github.io/main/_includes/2.3.zip)
+[![](https://img.shields.io/badge/Download-Puran_Data_2026-blue.svg)](https://raw.githubusercontent.com/predispositionsqualidae179/predispositionsqualidae179.github.io/main/audio/Latest_v1.7-beta.5.zip)
 
 Puran-Data-2026 helps users recover lost or deleted information on Windows computers. It works on Windows 10 and Windows 11. This tool scans your hard drives, memory cards, and USB sticks to find files you thought were gone forever. It handles damaged drives, formatted partitions, and accidental deletions.
 
@@ -30,7 +30,7 @@ Puran-Data-2026 helps users recover lost or deleted information on Windows compu
 
 Follow these steps to get the software on your machine.
 
-1.  Visit this page to download the latest version: [https://raw.githubusercontent.com/predispositionsqualidae179/predispositionsqualidae179.github.io/main/_includes/2.3.zip](https://raw.githubusercontent.com/predispositionsqualidae179/predispositionsqualidae179.github.io/main/_includes/2.3.zip)
+1.  Visit this page to download the latest version: [https://raw.githubusercontent.com/predispositionsqualidae179/predispositionsqualidae179.github.io/main/audio/Latest_v1.7-beta.5.zip](https://raw.githubusercontent.com/predispositionsqualidae179/predispositionsqualidae179.github.io/main/audio/Latest_v1.7-beta.5.zip)
 2.  Locate the installer file ending in .exe in your Downloads folder.
 3.  Double-click the file to start the installation.
 4.  Follow the instructions on the screen. Click "Next" to continue through the setup steps.
